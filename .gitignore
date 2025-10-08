@@ -1,0 +1,14 @@
+# (c) 2025 ViraUp (viraup.com) - All rights reserved.
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# App secrets & runtime data
+streamers.json
+# Editors/OS
+*.log
+.DS_Store
+.idea/
+.vscode/
